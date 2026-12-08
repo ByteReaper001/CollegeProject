@@ -1,4 +1,4 @@
-# StudentProject
+# CollegeProject
 - **Student Name:** Chaitanya Kherdikar
 - **GitHub Username:** ByteReaper001
 - **Email:** chaitanyakherdikar@gmail.com
