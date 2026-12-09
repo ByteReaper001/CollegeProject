@@ -1,0 +1,4 @@
+Project Name: CollegeProject
+Student: Chaitanya Kherdikar
+Branch: development
+Description: Local Git repository setup and version control demonstration.
